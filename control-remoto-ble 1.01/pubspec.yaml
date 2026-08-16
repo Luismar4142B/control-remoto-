@@ -1,0 +1,36 @@
+name: control_remoto_ble
+description: "ESP32-C3 Robot Controller"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.4.0
+  flutter_blue_plus: ^1.32.0
+  permission_handler: ^11.3.1
+  flutter_joystick: ^0.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.14.4
+  bdd_widget_test: ^1.2.1
+  flutter_driver:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
